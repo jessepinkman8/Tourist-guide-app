@@ -13,7 +13,6 @@
         android:theme="@style/Theme.HarmonyWalk"
 
         tools:targetApi="31">
-        <activity android:name=".FavoritesActivity" />
 
         <activity
             android:name=".MainActivity"

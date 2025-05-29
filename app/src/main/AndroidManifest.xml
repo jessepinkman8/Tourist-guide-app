@@ -11,8 +11,36 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.HarmonyWalk"
-
         tools:targetApi="31">
+
+        <activity
+            android:name=".RobertSchumannActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PirateShipActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SwanPondActivity"
+            android:exported="false" />
+        <activity
+            android:name=".StMarysCathedralAcivity"
+            android:exported="false" />
+        <activity
+            android:name=".GewandHouseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ForestParkActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WoodBridgeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".FavoriteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BestPlaceActivity"
+            android:exported="false" />
 
         <activity
             android:name=".MainActivity"

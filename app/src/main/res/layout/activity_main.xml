@@ -53,7 +53,7 @@
         </com.google.android.material.appbar.AppBarLayout>
 
         <LinearLayout
-            android:id="@+id/btn_bestPlace"
+            android:id="@+id/button_bestPlace"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="10dp"
@@ -71,7 +71,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-                android:drawablePadding="10dp"
+
                 android:gravity="center"
                 android:padding="10dp"
                 android:text="@string/best_place_to_visit" />
@@ -85,6 +85,7 @@
             android:orientation="horizontal">
 
             <LinearLayout
+                android:id="@+id/button_settings"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
@@ -104,7 +105,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:drawablePadding="10dp"
+
                     android:gravity="center"
                     android:padding="10dp"
                     android:textStyle="bold"
@@ -113,6 +114,7 @@
             </LinearLayout>
 
             <LinearLayout
+                android:id="@+id/button_map"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
@@ -132,7 +134,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:drawablePadding="10dp"
+
                     android:gravity="center"
                     android:padding="10dp"
                     android:textStyle="bold"
@@ -148,6 +150,7 @@
             android:orientation="horizontal">
 
             <LinearLayout
+                android:id="@+id/button_bestRewards"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
@@ -167,7 +170,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:drawablePadding="10dp"
+
                     android:gravity="center"
                     android:padding="10dp"
                     android:textStyle="bold"
@@ -176,6 +179,7 @@
             </LinearLayout>
 
             <LinearLayout
+                android:id="@+id/button_favorites"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="10dp"
@@ -195,7 +199,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:drawablePadding="10dp"
+
                     android:gravity="center"
                     android:padding="10dp"
                     android:textStyle="bold"

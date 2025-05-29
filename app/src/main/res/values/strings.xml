@@ -6,4 +6,54 @@
     <string name="map">Map</string>
     <string name="favorites">Favorites</string>
     <string name="rewards">Rewards</string>
+    <string name="wooden_bridge">Wooden Bridge</string>
+    <string name="robert_schumann">Robert Schumann Monument</string>
+    <string name="pirate_ship">Pirate Ship</string>
+    <string name="st_marys_cathedral">St Mary\'s Cathedral </string>
+    <string name="swan_pond">Swan Pond</string>
+    <string name="forest_park">Forest Park</string>
+    <string name="gewand_house">Gewand House</string>
+    <string name="robert_schumann_description">The Robert Schumann Monument in Zwickau honors the famous Romantic composer born in this city. Located near the Schumann House, the monument celebrates his contributions to classical music and stands as a cultural landmark for visitors and music lovers.t</string>
+    <string name="pirate_ship_description">In Zwickau, the Abenteuer Spielplatz Piratenschiff
+(Adventure Playground Pirate Ship) is a standout
+attraction for families and children. Located on
+Bachstraße, this imaginative playground offers a
+maritime-themed play experience.
+The playground is part of a 6,000-square-meter
+recreational area that includes green spaces and
+communal gardening areas, offering a pleasant
+environment for relaxation and community
+activities.</string>
+    <string name="st_marys_cathedral_description">St Mary\'s Church in Zwickau - St Mary\'s
+Cathedral since 1935 - is one of the most
+valuable late Gothic hall churches in Saxony.
+The baptism of
+little Robert Schumann on 14 June 1810 is
+recorded in the baptismal register of St Mary\'s
+Church. </string>
+    <string name="swan_pond_description">The park by the swan pond is the oldest garden
+design complex in Zwickau. The foundation stone
+for the complex, which originally consisted of five
+ponds, was laid in 1473 on the initiative of two
+councillors and mining entrepreneurs, Martin
+Römer and Hans Federangel.
+The plans for the design of the park with the
+Great Pond as its centrepiece were drawn up in
+the middle of the 19th century.</string>
+    <string name="forest_park_description">Forest Park</string>
+    <string name="gewand_house_description">The Gewandhaus in Zwickau is a historic building
+and former cloth merchants\' hall, now serving as
+a concert and event venue.
+Known for its beautiful architecture, it hosts
+cultural performances, exhibitions, and community
+events in the heart of the city.</string>
+    <string name="wooden_bridge_description">"Röhrensteg", the oldest still existing bridge in
+Zwickau (Saxony, Germany). It has been built the
+first time in 1350, but has been destroyed a few
+times due to high water. The current bridge as
+shown in the image has been built in 1790. This
+bridge was used to bring fresh water with wooden
+tubes (“tubes”) into the city.</string>
+    <string name="profile">Profile</string>
+
 </resources>

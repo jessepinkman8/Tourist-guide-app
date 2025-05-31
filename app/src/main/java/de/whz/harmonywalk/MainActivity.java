@@ -41,6 +41,10 @@ public class MainActivity extends AppCompatActivity {
             Intent intent = new Intent(this, FavoriteActivity.class);
             startActivity(intent);
         } );
+        button_settings.setOnClickListener(v ->{
+            Intent intent = new Intent(this, SettingsActivity.class);
+            startActivity(intent);
+        } );
 
     }
 }

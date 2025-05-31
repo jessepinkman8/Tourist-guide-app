@@ -54,6 +54,27 @@ times due to high water. The current bridge as
 shown in the image has been built in 1790. This
 bridge was used to bring fresh water with wooden
 tubes (“tubes”) into the city.</string>
+
     <string name="profile">Profile</string>
+    <string name="faq">
+    <b>How do I create an account?</b>\n
+    Navigate to the sign-up page and fill in the required details like name, email, and password\n\n
+
+    <b>What is the Robert Schumann City-Walk App?</b>\n
+    The app is designed to guide tourists through Zwickau, Germany, exploring locations associated with the composer Robert Schumann while learning about his life and the city\'s architectural history.\n\n
+
+    <b>What rewards can I win?</b>\n
+    Rewards include discount vouchers for local shops, cafes, or attractions, as well as digital badges and achievements within the app.\n\n
+
+    <b>What languages are supported?</b>\n
+    Currently, the app supports English and German. Additional languages may be added in future updates.
+</string>
+    <string name="about"><b>Welcome to the Robert Schumann City-Walk App!</b>\n\n
+        Explore Zwickau like never before by immersing yourself in the life and legacy of Robert Schumann, one of the greatest composers of the Romantic era. This app combines Maps,Augmented reality and cutting-edge\ntechnology to make your city tour interactive,\ninformative, and fun.\n \n
+        <b>Our Vision:</b>\n\n
+        We aim to blend culture, technology, and user-centered design to provide an unforgettable touring experience. By celebrating Robert Schumann\'s legacy, we hope to connect visitors with the history, art, and charm of Zwickau.\n \n
+        <b>Acknowledgments:</b>\n\n
+        This app was created as part of a university project to enhance tourism in Zwickau while honoring the timeless contributions of Robert Schumann to music and culture. Thank you for joining us on this journey through history and harmony!</string>
+
 
 </resources>

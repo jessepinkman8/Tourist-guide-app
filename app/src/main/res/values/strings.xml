@@ -13,7 +13,10 @@
     <string name="swan_pond">Swan Pond</string>
     <string name="forest_park">Forest Park</string>
     <string name="gewand_house">Gewand House</string>
-    <string name="robert_schumann_description">The Robert Schumann Monument in Zwickau honors the famous Romantic composer born in this city. Located near the Schumann House, the monument celebrates his contributions to classical music and stands as a cultural landmark for visitors and music lovers.t</string>
+    <string name="robert_schumann_description">The Robert Schumann Monument in Zwickau honors
+        the famous Romantic composer born in this city. Located near the Schumann House,
+        the monument celebrates his contributions to classical music and stands as a cultural
+        landmark for visitors and music lovers.t</string>
     <string name="pirate_ship_description">In Zwickau, the Abenteuer Spielplatz Piratenschiff
 (Adventure Playground Pirate Ship) is a standout
 attraction for families and children. Located on
@@ -24,42 +27,63 @@ recreational area that includes green spaces and
 communal gardening areas, offering a pleasant
 environment for relaxation and community
 activities.</string>
-    <string name="st_marys_cathedral_description">St Mary\'s Church in Zwickau - St Mary\'s
-Cathedral since 1935 - is one of the most
-valuable late Gothic hall churches in Saxony.
-The baptism of
-little Robert Schumann on 14 June 1810 is
-recorded in the baptismal register of St Mary\'s
-Church. </string>
-    <string name="swan_pond_description">The park by the swan pond is the oldest garden
-design complex in Zwickau. The foundation stone
-for the complex, which originally consisted of five
-ponds, was laid in 1473 on the initiative of two
-councillors and mining entrepreneurs, Martin
-Römer and Hans Federangel.
-The plans for the design of the park with the
-Great Pond as its centrepiece were drawn up in
-the middle of the 19th century.</string>
-    <string name="forest_park_description">Forest Park The park boasts a
-        diverse landscape characterized by rolling hills and a mix of deciduous
-        and coniferous trees, including beech, maple, oak, spruce, pine, larch,
-        and Douglas fir.This variety creates a vibrant ecosystem that supports
-        a wide range of flora and fauna. A highlight is the annual blooming of
-        historic rhododendron and azalea plantations each May,attracting nature
-        enthusiasts and photographers alike</string>
+    <string name="st_marys_cathedral_description">This magnificent Gothic-style cathedral,
+        located in the Altmarkt (Old Market), is one of Zwickau’s defining architectural
+        monuments. Originally built in 1180, it has undergone several expansions and
+        restorations over the centuries.
+🎵 Highlights:
+A Gottfried Silbermann organ, famous across Europe.
+Intricate Gothic vaults and sandstone sculptures.
+Medieval altar art, including rare depictions of Saxon saints.
+        It’s not just a church; it’s a living piece of Saxon ecclesiastical history,
+        still hosting services, weddings, and sacred music concerts.
+ </string>
+    <string name="swan_pond_description">The Schwanenteich (Swan Pond) is a cherished part of
+        Zwickau’s green urban fabric, situated within walking distance of the city center.
+        Historically developed in the 19th century as part of the city’s public park expansion,
+        this pond was meant to combine aesthetic beauty with leisure.
+🦢 Key Features:
+Home to swans, ducks, and seasonal birds.
+Surrounded by benches, willow trees, and flower beds.
+Small island in the center often used as a nesting ground.
+        Today, it functions as both a romantic backdrop for locals and a calm space for
+        reading, picnicking, or casual strolls. Nearby cafés and seasonal kiosks make it
+        a delightful social space during summer.
+</string>
+    <string name="forest_park_description">The Forest Park is Zwickau’s natural sanctuary,
+        spreading over hectares of lightly managed forest, open grasslands, and walking/biking
+        trails. Originally inspired by English landscape gardens and 20th-century health
+        urbanism, it was planned to bring fresh air and mental health benefits to city
+        dwellers.
+🌲 What makes it special?
+Jogging and Nordic walking paths through native forest.
+Children’s nature trails and educational boards.
+Quiet zones for meditation and birdwatching.
+        In autumn, the park becomes a mosaic of orange and red leaves, while in spring,
+        localflora like wild garlic and crocuses emerge — a visual treat.
+</string>
     <string name="gewand_house_description">The Gewandhaus in Zwickau is a historic building
-and former cloth merchants\' hall, now serving as
-a concert and event venue.
-Known for its beautiful architecture, it hosts
-cultural performances, exhibitions, and community
-events in the heart of the city.</string>
-    <string name="wooden_bridge_description">"Röhrensteg", the oldest still existing bridge in
-Zwickau (Saxony, Germany). It has been built the
-first time in 1350, but has been destroyed a few
-times due to high water. The current bridge as
-shown in the image has been built in 1790. This
-bridge was used to bring fresh water with wooden
-tubes (“tubes”) into the city.</string>
+        with a rich legacy that dates back to the early 16th century. Constructed between 1522
+        and 1525, it originally served as the guild and trading house for the city\\\'s clothmakers.
+        A notable feature of its late Gothic gable façade is the depiction of eyeglasses,
+        symbolizing the meticulous quality checks performed by the guild\'s masters. Over the
+        centuries, the Gewandhaus has undergone various transformations, including serving as
+        a venue for fairs, a military drill hall, and even a hospital during wartime. In 1823,
+        it was repurposed as a theater, marking the beginning of its cultural significance. The
+        Gewandhaus has since hosted numerous performances, including works by Robert Schumann,
+        who attended his first opera there at the age of 13. After extensive renovations completed
+        in 2021,.</string>
+    <string name="wooden_bridge_description">Though smaller in scale, the wooden bridges of
+        Zwickau’s parklands are symbols of sustainable design and heritage-inspired
+        architecture.
+🌾 Found in:
+Swan Pond park area.
+Near smaller brooks in Waldpark.
+        Built with locally sourced timber, they embody Saxony’s traditional building methods.
+        Their subtle curvature and railings make them ideal spots for photography and
+        quiet reflection — a perfect blend of function and rustic beauty.
+
+</string>
 
     <string name="profile">Profile</string>
     <string name="faq">

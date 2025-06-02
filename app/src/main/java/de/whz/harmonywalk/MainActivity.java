@@ -45,6 +45,14 @@ public class MainActivity extends AppCompatActivity {
             Intent intent = new Intent(this, SettingsActivity.class);
             startActivity(intent);
         } );
+        button_map.setOnClickListener(v ->{
+            Intent intent = new Intent(this, MapActivity.class);
+            startActivity(intent);
+        } );
+        button_bestRewards.setOnClickListener(v ->{
+            Intent intent = new Intent(this, RewardActivity.class);
+            startActivity(intent);
+        } );
 
     }
 }

@@ -35,6 +35,7 @@ public class ForestParkActivity extends AppCompatActivity {
             finish();
         });
 
+
         fav=sharedPreferences.getBoolean("fav_forest_park",false);
         if (fav){
             iv_fav.setImageDrawable(getDrawable(R.drawable.ic_fav_red));

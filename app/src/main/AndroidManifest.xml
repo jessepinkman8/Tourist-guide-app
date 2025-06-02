@@ -2,6 +2,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,7 +16,32 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.HarmonyWalk"
         tools:targetApi="31">
+        <activity
+            android:name=".VisitActivity"
+            android:exported="false" />
 
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LanguageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FAQActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MapActivity"
+            android:exported="false" />
         <activity
             android:name=".RobertSchumannActivity"
             android:exported="false" />
@@ -34,7 +63,6 @@
         <activity
             android:name=".WoodBridgeActivity"
             android:exported="false" />
-
         <activity
             android:name=".FavoriteActivity"
             android:exported="false" />
@@ -42,24 +70,11 @@
             android:name=".BestPlaceActivity"
             android:exported="false" />
         <activity
+            android:name=".RewardActivity"
+            android:exported="false" />
+        <activity
             android:name=".SettingsActivity"
             android:exported="false" />
-        <activity
-            android:name=".AboutActivity"
-            android:exported="false" />
-        <activity
-            android:name=".LanguageActivity"
-            android:exported="false" />
-        <activity
-            android:name=".EmergencyActivity"
-            android:exported="false" />
-        <activity
-            android:name=".FAQActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ProfileActivity"
-            android:exported="false" />
-
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -72,5 +87,3 @@
     </application>
 
 </manifest>
-
-<!--Hello world-->

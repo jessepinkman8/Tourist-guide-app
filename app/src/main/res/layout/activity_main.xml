@@ -51,15 +51,22 @@
                     android:src="@drawable/ic_uk" />
             </RelativeLayout>
         </com.google.android.material.appbar.AppBarLayout>
+        <ImageView
+            android:id="@+id/topImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:layout_margin="10dp"
+            android:src="@drawable/top_image_placeholder" />
 
         <LinearLayout
             android:id="@+id/button_bestPlace"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="10dp"
+            android:layout_margin="8dp"
             android:background="@drawable/outline"
             android:orientation="horizontal"
-            android:padding="10dp">
+            android:padding="8dp">
 
             <ImageView
                 android:layout_width="150dp"

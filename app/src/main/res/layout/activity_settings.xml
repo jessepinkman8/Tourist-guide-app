@@ -49,28 +49,8 @@
             </LinearLayout>
         </com.google.android.material.appbar.AppBarLayout>
 
-        <TextView
-            android:id="@+id/tv_emergency"
-            style="@style/TextAppearance.AppCompat.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:padding="16dp"
-            android:layout_margin="10dp"
-            android:gravity="center"
-            android:background="@drawable/outline"
-            android:text="Emergency Contact" />
-        <TextView
-            android:id="@+id/tv_profile"
-            style="@style/TextAppearance.AppCompat.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:padding="16dp"
-            android:layout_margin="10dp"
-            android:gravity="center"
-            android:background="@drawable/outline"
-            android:text="Profile" />
+
+
         <TextView
             android:id="@+id/tv_language"
             style="@style/TextAppearance.AppCompat.Button"

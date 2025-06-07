@@ -44,8 +44,6 @@ public class SettingsActivity extends AppCompatActivity {
         editor = sharedPreferences.edit();
 
         ivBack = findViewById(R.id.ivBack);
-        tv_emergency = findViewById(R.id.tv_emergency);
-        tv_profile = findViewById(R.id.tv_profile);
         tv_language = findViewById(R.id.tv_language);
         tv_about = findViewById(R.id.tv_about);
         tv_faq = findViewById(R.id.tv_faq);
@@ -54,15 +52,6 @@ public class SettingsActivity extends AppCompatActivity {
     private void setupClickListeners() {
         ivBack.setOnClickListener(v -> finish());
 
-        tv_emergency.setOnClickListener(v -> {
-            Intent intent = new Intent(this, EmergencyActivity.class);
-            startActivity(intent);
-        });
-
-        tv_profile.setOnClickListener(v -> {
-            Intent intent = new Intent(this, ProfileActivity.class);
-            startActivity(intent);
-        });
 
         tv_language.setOnClickListener(v -> {
             Intent intent = new Intent(this, LanguageActivity.class);

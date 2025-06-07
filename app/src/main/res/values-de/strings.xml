@@ -104,6 +104,28 @@ Nahe kleineren Bächen im Waldpark.
         <b>Danksagungen:</b>\n\n
         Diese App wurde als Teil eines Universitätsprojekts erstellt, um den Tourismus in Zwickau zu fördern und gleichzeitig die zeitlosen Beiträge Robert Schumanns zur Musik und Kultur zu würdigen. Vielen Dank, dass Sie uns auf dieser Reise durch Geschichte und Harmonie begleiten!</string>
     <string name="visit_a_place_to_get_10_points"><u>Besuchen Sie einen Ort, um 10 Punkte zu erhalten</u>  >></string>
+
+
+    <string name="robert_schumann_house">Robert-Schumann-Haus</string>
+    <string name="robert_schumann_house_desc">Das Robert-Schumann-Haus befindet sich im historischen Zentrum von Zwickau und ist der Geburtsort des berühmten romantischen Komponisten Robert Schumann, der 1810 geboren wurde. Heute dient es als Museum und Forschungszentrum, das seinem Leben und Vermächtnis gewidmet ist. Das Gebäude beherbergt eine umfangreiche Sammlung von Originalmanuskripten, Briefen und Schumanns eigenem Flügel. Besucher können Ausstellungen erkunden, die seine Beziehung zu seiner Frau Clara Schumann beleuchten, einer talentierten Pianistin und Komponistin. Das Haus verfügt auch über einen kleinen Konzertsaal, in dem Kammermusikaufführungen stattfinden.</string>
+
+    <string name="zwickau_town_hall">Zwickauer Rathaus</string>
+    <string name="zwickau_town_hall_desc">Das Zwickauer Rathaus ist eines der architektonischen Juwelen der Stadt. Es wurde im 15. Jahrhundert erbaut und befindet sich am Hauptmarkt, wobei es sowohl gotische als auch Renaissance-Einflüsse widerspiegelt. Die Fassade des Gebäudes zeigt kunstvolle Giebel, Spitzbogenfenster und einen goldenen Löwen, das Wahrzeichen der Stadt. Während es weiterhin Sitz der Stadtverwaltung ist, beherbergt das Rathaus auch standesamtliche Trauungen und kulturelle Empfänge. Seine historische Bedeutung wird dadurch unterstrichen, dass es seit Jahrhunderten ein Zentrum der Verwaltung und Zeremonien ist.</string>
+
+    <string name="osterstein_castle">Schloss Osterstein</string>
+    <string name="osterstein_castle_desc">Schloss Osterstein ist eines der bedeutendsten historischen Wahrzeichen Zwickaus. Ursprünglich im 13. Jahrhundert als Residenz für den örtlichen Adel erbaut, hat das Schloss mehrere Transformationen durchlaufen, insbesondere in der Barockzeit. Im 20. Jahrhundert diente es als Krankenhaus und Militärgebäude. Nach umfangreichen Restaurierungsarbeiten sind Teile des Schlosses nun für die Öffentlichkeit zugänglich, und ein Bereich wurde in ein Hotel und Restaurant umgewandelt. Mit seinen robusten Steinmauern, großen Sälen und panoramischen Lage bietet es sowohl historisches Interesse als auch landschaftliche Schönheit.</string>
+
+    <string name="august_horch_museum">August-Horch-Museum</string>
+    <string name="august_horch_museum_desc">Das August-Horch-Museum würdigt Zwickaus zentrale Rolle in der deutschen Automobilindustrie. Benannt nach August Horch, dem Gründer von Audi, befindet sich das Museum in einem ehemaligen Horch-Fabrikgebäude. Es beherbergt eine beeindruckende Sammlung von Oldtimern, darunter Horch-, Audi-, Auto Union- und Trabant-Fahrzeuge. Die Ausstellungen führen Besucher durch die Entwicklung der Automobilherstellung in Sachsen und zeigen klassische Motoren, Designmodelle und interaktive Exponate wie Fließbandsimulationen. Es ist ein Muss für Autoliebhaber und Historiker gleichermaßen.</string>
+
+    <string name="former_german_house">Ehemaliges Deutsches Haus</string>
+    <string name="former_german_house_desc">Dieses historische Gebäude ist ein schönes Beispiel für frühe sächsische Wohn- und Bürgerarchitektur. Charakterisiert durch seine Fachwerkfassade, Steinfundamente und das steile Giebeldach, diente das Deutsche Haus einst als Gasthof oder Zunfthaus für reisende Kaufleute. Die detaillierten Holzschnitzereien und mittelalterliche Handwerkskunst spiegeln den Reichtum und die Kunstfertigkeit Zwickaus während der Renaissance wider. Obwohl sich seine genaue historische Nutzung im Laufe der Jahrhunderte geändert haben mag, bleibt das Gebäude ein architektonisches Wahrzeichen und wird gelegentlich für kulturelle oder administrative Zwecke genutzt.</string>
+
+    <string name="grammar_school">Gymnasium</string>
+    <string name="grammar_school_desc">Zwickaus Gymnasien, wie das Clara-Wieck-Gymnasium oder das Käthe-Kollwitz-Gymnasium, sind für ihre akademische Exzellenz und kulturelle Bereicherung bekannt. Oft in historischen Gebäuden aus dem 19. Jahrhundert untergebracht, betonen diese Schulen einen umfassenden Lehrplan einschließlich Naturwissenschaften, Sprachen und Künsten. Viele Absolventen sind einflussreich im deutschen Bildungswesen und öffentlichen Leben geworden. Diese Institutionen arbeiten häufig mit örtlichen Museen und Konservatorien zusammen, um das Lernen der Schüler zu verbessern.</string>
+
+    <string name="zum_goldnen_anker">Zum Goldnen Anker</string>
+    <string name="zum_goldnen_anker_desc">Dieses ehemalige Gasthaus oder Wirtshaus, wahrscheinlich aus dem 18. oder 19. Jahrhundert stammend, diente als traditionelle Herberge für Händler und Reisende, die durch Zwickau kamen. Gasthäuser wie "Zum Goldnen Anker" waren während Zwickaus Zeit als Handelszentrum von entscheidender Bedeutung. Der Name deutet auf nautische Themen hin und spiegelt ein Gefühl von Sicherheit und Ruhe wider. Obwohl es möglicherweise nicht mehr als Gasthof fungiert, ist das Gebäude von historischem Wert und beherbergt heute möglicherweise ein Restaurant oder Privatwohnung.</string>
     <string name="emergency_contact">Emergency Contact</string>
     <string name="faq_short">F&amp;Q</string>
 <!--    ffg-->

@@ -34,7 +34,27 @@
         <activity
             android:name=".FAQActivity"
             android:exported="false" />
-
+        <activity
+            android:name=".ZumGoldnenAnkerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GrammarSchoolActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FormerGermanHouseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AugustHorchMuseumActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OstersteinCastleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ZwickauTownHallActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RobertSchumannHouseActivity"
+            android:exported="false" />
         <activity
             android:name=".MapActivity"
             android:exported="false" />

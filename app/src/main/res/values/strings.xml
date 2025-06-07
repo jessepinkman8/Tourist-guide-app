@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">Harmony Walk</string>
     <string name="language_change">Language Change</string>
-    <string name="best_place_to_visit">Best Place to Visit</string>
+    <string name="best_place_to_visit">Highlights in Zwickau</string>
     <string name="settings">Settings</string>
     <string name="map">Map</string>
     <string name="favorites">Favorites</string>

@@ -85,6 +85,7 @@ Near smaller brooks in Waldpark.
 
 </string>
 
+
     <string name="profile">Profile</string>
     <string name="faq">
     <b>How do I create an account?</b>\n
@@ -106,5 +107,7 @@ Near smaller brooks in Waldpark.
         <b>Acknowledgments:</b>\n\n
         This app was created as part of a university project to enhance tourism in Zwickau while honoring the timeless contributions of Robert Schumann to music and culture. Thank you for joining us on this journey through history and harmony!</string>
     <string name="visit_a_place_to_get_10_points"><u>Visit a place to get 10 points</u>  >></string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="faq_short">F&amp;Q</string>
 
 </resources>

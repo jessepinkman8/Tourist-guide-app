@@ -33,6 +33,8 @@ public class MapActivity extends AppCompatActivity implements OnMapReadyCallback
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        String language = LocaleHelper.getLanguage(this);
+        LocaleHelper.setLocale(this, language);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_map);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {

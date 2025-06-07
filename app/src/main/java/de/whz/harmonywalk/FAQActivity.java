@@ -13,6 +13,8 @@ public class FAQActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        String language = LocaleHelper.getLanguage(this);
+        LocaleHelper.setLocale(this, language);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_faqactivity);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {

@@ -1,3 +1,109 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources></resources>
-<!--djid-->
+<resources>
+    <string name="app_name">Harmony Walk</string>
+    <string name="language_change">Sprache ändern</string>
+    <string name="best_place_to_visit">Sehenswürdigkeiten in Zwickau</string>
+    <string name="settings">Einstellungen</string>
+    <string name="map">Karte</string>
+    <string name="favorites">Favoriten</string>
+    <string name="rewards">Belohnungen</string>
+    <string name="wooden_bridge">Holzbrücke</string>
+    <string name="robert_schumann">Robert-Schumann-Denkmal</string>
+    <string name="pirate_ship">Piratenschiff</string>
+    <string name="st_marys_cathedral">Dom St. Marien</string>
+    <string name="swan_pond">Schwanenteich</string>
+    <string name="forest_park">Waldpark</string>
+    <string name="gewand_house">Gewandhaus</string>
+    <string name="robert_schumann_description">Das Robert-Schumann-Denkmal in Zwickau ehrt
+        den berühmten romantischen Komponisten, der in dieser Stadt geboren wurde. Das Denkmal
+        befindet sich in der Nähe des Schumann-Hauses und würdigt seine Beiträge zur klassischen
+        Musik. Es steht als kulturelles Wahrzeichen für Besucher und Musikliebhaber.</string>
+    <string name="pirate_ship_description">In Zwickau ist der Abenteuer-Spielplatz Piratenschiff
+eine herausragende Attraktion für Familien und
+Kinder. Dieser fantasievolle Spielplatz befindet sich
+in der Bachstraße und bietet ein maritimes
+Spielerlebnis.
+Der Spielplatz ist Teil eines 6.000 Quadratmeter
+großen Erholungsgebiets mit Grünflächen und
+Gemeinschaftsgärten, das eine angenehme
+Umgebung für Entspannung und
+Gemeinschaftsaktivitäten bietet.</string>
+    <string name="st_marys_cathedral_description">Diese prächtige Kathedrale im gotischen Stil
+        befindet sich am Altmarkt und ist eines der prägenden architektonischen Denkmäler
+        Zwickaus. Ursprünglich 1180 erbaut, wurde sie über die Jahrhunderte mehrfach erweitert
+        und restauriert.
+🎵 Höhepunkte:
+Eine Gottfried-Silbermann-Orgel, berühmt in ganz Europa.
+Kunstvolle gotische Gewölbe und Sandsteinskulpturen.
+Mittelalterliche Altarkunst, einschließlich seltener Darstellungen sächsischer Heiliger.
+        Es ist nicht nur eine Kirche, sondern ein lebendiges Stück sächsischer
+        Kirchengeschichte, in der noch immer Gottesdienste, Hochzeiten und geistliche
+        Konzerte stattfinden.</string>
+    <string name="swan_pond_description">Der Schwanenteich ist ein geschätzter Teil von
+        Zwickaus grünem Stadtgefüge und liegt nur wenige Gehminuten vom Stadtzentrum entfernt.
+        Historisch im 19. Jahrhundert als Teil der öffentlichen Parkerweiterung der Stadt
+        entwickelt, sollte dieser Teich ästhetische Schönheit mit Erholung verbinden.
+🦢Hauptmerkmale:
+Heimat für Schwäne, Enten und Saisonvögel.
+Umgeben von Bänken, Weidenbäumen und Blumenbeeten.
+Kleine Insel in der Mitte, oft als Nistplatz genutzt.
+        Heute dient er sowohl als romantische Kulisse für Einheimische als auch als ruhiger
+        Ort zum Lesen, Picknicken oder für gemütliche Spaziergänge. Nahegelegene Cafés und
+        saisonale Kioske machen ihn im Sommer zu einem herrlichen sozialen Raum.</string>
+    <string name="forest_park_description">Der Waldpark ist Zwickaus natürliches Refugium und
+        erstreckt sich über Hektar von leicht bewirtschaftetem Wald, offenen Grasflächen und
+        Wander-/Radwegen. Ursprünglich inspiriert von englischen Landschaftsgärten und dem
+        Gesundheitsstädtebau des 20. Jahrhunderts, wurde er geplant, um Stadtbewohnern frische
+        Luft und mentale Gesundheitsvorteile zu bringen.
+🌲Was macht ihn besonders?
+Jogging- und Nordic-Walking-Pfade durch heimischen Wald.
+Kindernaturpfade und Bildungstafeln.
+Ruhezonen für Meditation und Vogelbeobachtung.
+        Im Herbst wird der Park zu einem Mosaik aus orangefarbenen und roten Blättern, während
+        im Frühling einheimische Flora wie Bärlauch und Krokusse erscheinen — ein visueller
+        Genuss.</string>
+    <string name="gewand_house_description">Das Gewandhaus in Zwickau ist ein historisches
+        Gebäude mit einem reichen Erbe, das bis ins frühe 16. Jahrhundert zurückreicht.
+        Zwischen 1522 und 1525 erbaut, diente es ursprünglich als Zunft- und Handelshaus für
+        die Tuchmacher der Stadt. Ein bemerkenswertes Merkmal seiner spätgotischen Giebelfassade
+        ist die Darstellung einer Brille, die die akribischen Qualitätskontrollen der
+        Zunftmeister symbolisiert. Über die Jahrhunderte hat das Gewandhaus verschiedene
+        Wandlungen durchgemacht, darunter als Veranstaltungsort für Messen, Militärexerzierhalle
+        und sogar als Krankenhaus in Kriegszeiten. 1823 wurde es als Theater umfunktioniert,
+        was den Beginn seiner kulturellen Bedeutung markierte. Das Gewandhaus hat seitdem
+        zahlreiche Aufführungen beherbergt, darunter Werke von Robert Schumann, der dort im
+        Alter von 13 Jahren seine erste Oper besuchte. Nach umfangreichen Renovierungen, die
+        2021 abgeschlossen wurden.</string>
+    <string name="wooden_bridge_description">Obwohl kleiner im Maßstab, sind die Holzbrücken
+        in Zwickaus Parklandschaften Symbole nachhaltigen Designs und von der Tradition
+        inspirierter Architektur.
+🌾 Zu finden in:
+Schwanenteich-Parkbereich.
+Nahe kleineren Bächen im Waldpark.
+        Gebaut mit lokal beschafftem Holz, verkörpern sie Sachsens traditionelle Baumethoden.
+        Ihre subtile Krümmung und Geländer machen sie zu idealen Orten für Fotografie und
+        stille Besinnung — eine perfekte Mischung aus Funktion und rustikaler Schönheit.</string>
+
+    <string name="profile">Profil</string>
+    <string name="faq">
+    <b>Wie erstelle ich ein Konto?</b>\n
+    Navigieren Sie zur Anmeldeseite und füllen Sie die erforderlichen Details wie Name, E-Mail und Passwort aus.\n\n
+
+    <b>Was ist die Robert Schumann City-Walk App?</b>\n
+    Die App wurde entwickelt, um Touristen durch Zwickau, Deutschland, zu führen und Orte zu erkunden, die mit dem Komponisten Robert Schumann verbunden sind, während sie mehr über sein Leben und die Architekturgeschichte der Stadt erfahren.\n\n
+
+    <b>Welche Belohnungen kann ich gewinnen?</b>\n
+    Belohnungen umfassen Rabattgutscheine für lokale Geschäfte, Cafés oder Attraktionen sowie digitale Abzeichen und Erfolge innerhalb der App.\n\n
+
+    <b>Welche Sprachen werden unterstützt?</b>\n
+    Derzeit unterstützt die App Englisch und Deutsch. Zusätzliche Sprachen können in zukünftigen Updates hinzugefügt werden.
+</string>
+    <string name="about"><b>Willkommen in der Robert Schumann City-Walk App!</b>\n\n
+        Erkunden Sie Zwickau wie nie zuvor, indem Sie in das Leben und Vermächtnis von Robert Schumann eintauchen, einem der größten Komponisten der Romantik. Diese App kombiniert Karten, Augmented Reality und modernste\nTechnologie, um Ihre Stadttour interaktiv,\ninformativ und unterhaltsam zu gestalten.\n \n
+        <b>Unsere Vision:</b>\n\n
+        Wir möchten Kultur, Technologie und benutzerzentriertes Design verbinden, um ein unvergessliches Tourerlebnis zu bieten. Durch die Würdigung von Robert Schumanns Vermächtnis hoffen wir, Besucher mit der Geschichte, Kunst und dem Charme von Zwickau zu verbinden.\n \n
+        <b>Danksagungen:</b>\n\n
+        Diese App wurde als Teil eines Universitätsprojekts erstellt, um den Tourismus in Zwickau zu fördern und gleichzeitig die zeitlosen Beiträge Robert Schumanns zur Musik und Kultur zu würdigen. Vielen Dank, dass Sie uns auf dieser Reise durch Geschichte und Harmonie begleiten!</string>
+    <string name="visit_a_place_to_get_10_points"><u>Besuchen Sie einen Ort, um 10 Punkte zu erhalten</u>  >></string>
+    <string name="emergency_contact">Emergency Contact</string>
+    <string name="faq_short">F&amp;Q</string>
+</resources>

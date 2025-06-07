@@ -21,12 +21,12 @@ public class VisitActivity extends AppCompatActivity {
     ImageView ivBack;
     public static SharedPreferences sharedPreferences;
     public static SharedPreferences.Editor editor;
+    RelativeLayout button_zum_goldnen_anker, button_grammar_school, button_former_german_house, button_august_horch_museum, button_osterstein_castle, button_zwickau_town_hall, button_robert_schumann_house;
+    MaterialSwitch switch_grammar_school, switch_zum_goldnen_anker, switch_former_german_house, switch_august_horch_museum, switch_osterstein_castle, switch_zwickau_town_hall, switch_robert_schumann_house;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        String language = LocaleHelper.getLanguage(this);
-        LocaleHelper.setLocale(this, language);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_visit);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -52,6 +52,23 @@ public class VisitActivity extends AppCompatActivity {
         switchSwan = findViewById(R.id.switchSwan);
         switchPirate = findViewById(R.id.switchPirate);
         switchGewand = findViewById(R.id.switchGewand);
+
+        switch_august_horch_museum = findViewById(R.id.switch_august_horch_museum);
+        switch_former_german_house = findViewById(R.id.switch_former_german_house);
+        switch_grammar_school = findViewById(R.id.switch_grammar_school);
+        switch_osterstein_castle = findViewById(R.id.switch_osterstein_castle);
+        switch_zwickau_town_hall = findViewById(R.id.switch_zwickau_town_hall);
+        switch_zum_goldnen_anker = findViewById(R.id.switch_zum_goldnen_anker);
+        switch_robert_schumann_house = findViewById(R.id.switch_robert_schumann_house);
+
+
+        button_zum_goldnen_anker = findViewById(R.id.button_zum_goldnen_anker);
+        button_grammar_school = findViewById(R.id.button_grammar_school);
+        button_former_german_house = findViewById(R.id.button_former_german_house);
+        button_august_horch_museum = findViewById(R.id.button_august_horch_museum);
+        button_osterstein_castle = findViewById(R.id.button_osterstein_castle);
+        button_zwickau_town_hall = findViewById(R.id.button_zwickau_town_hall);
+        button_robert_schumann_house = findViewById(R.id.button_robert_schumann_house);
 
 
         ivBack.setOnClickListener(v -> {
@@ -122,6 +139,41 @@ public class VisitActivity extends AppCompatActivity {
             editor.apply();
 
         });
+        switch_robert_schumann_house.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_robert_schumann_houseStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_zwickau_town_hall.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_zwickau_town_hallStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_zum_goldnen_anker.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_zum_goldnen_ankerStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_grammar_school.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_grammar_schoolStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_former_german_house.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_former_german_houseStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_osterstein_castle.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_osterstein_castleStatus", isChecked);
+            editor.apply();
+
+        });
+        switch_august_horch_museum.setOnCheckedChangeListener((compoundButton, isChecked) -> {
+            editor.putBoolean("switch_august_horch_museumStatus", isChecked);
+            editor.apply();
+
+        });
     }
 
     @Override
@@ -134,6 +186,13 @@ public class VisitActivity extends AppCompatActivity {
         switchForest.setChecked(sharedPreferences.getBoolean("switchForestStatus", false));
         switchGewand.setChecked(sharedPreferences.getBoolean("switchGewandStatus", false));
         switchCathedral.setChecked(sharedPreferences.getBoolean("switchCathedralStatus", false));
+        switch_robert_schumann_house.setChecked(sharedPreferences.getBoolean("switch_robert_schumann_houseStatus", false));
+        switch_zwickau_town_hall.setChecked(sharedPreferences.getBoolean("switch_zwickau_town_hallStatus", false));
+        switch_osterstein_castle.setChecked(sharedPreferences.getBoolean("switch_osterstein_castleStatus", false));
+        switch_august_horch_museum.setChecked(sharedPreferences.getBoolean("switch_august_horch_museumStatus", false));
+        switch_former_german_house.setChecked(sharedPreferences.getBoolean("switch_former_german_houseStatus", false));
+        switch_grammar_school.setChecked(sharedPreferences.getBoolean("switch_grammar_schoolStatus", false));
+        switch_zum_goldnen_anker.setChecked(sharedPreferences.getBoolean("switch_zum_goldnen_ankerStatus", false));
 
     }
 }

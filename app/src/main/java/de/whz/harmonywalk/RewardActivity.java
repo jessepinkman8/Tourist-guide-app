@@ -22,14 +22,12 @@ public class RewardActivity extends AppCompatActivity {
     TextView tv_point, placeVisited, tv_percent, tvVisited;
     ImageView ivBack;
     LinearProgressIndicator progressIndicator;
-    Integer visited=0,total=7;
+    Integer visited=0,total=14;
     Double percentage=0.0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        String language = LocaleHelper.getLanguage(this);
-        LocaleHelper.setLocale(this, language);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_reward);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -83,6 +81,28 @@ public class RewardActivity extends AppCompatActivity {
         {
             visited++;
         }
+        if (sharedPreferences.getBoolean("switch_robert_schumann_houseStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_zwickau_town_hallStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_osterstein_castleStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_august_horch_museumStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_former_german_houseStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_grammar_schoolStatus", false))  {
+            visited++;
+        }
+        if (sharedPreferences.getBoolean("switch_zum_goldnen_ankerStatus", false))  {
+            visited++;
+        }
+
 
         if (visited>0){
             tv_point.setText(String.valueOf(visited*10));

@@ -61,8 +61,8 @@ public class AugustHorchMuseumActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.733182114267855;
-            double longitude = 12.484095107437556;
+            double latitude = 50.7328511;
+            double longitude = 12.4840803;
 
             launchMap(latitude, longitude);
         });

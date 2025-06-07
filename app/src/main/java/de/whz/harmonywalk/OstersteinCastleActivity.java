@@ -61,8 +61,8 @@ public class OstersteinCastleActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.7180515;
-            double longitude = 12.4978652;
+            double latitude = 50.7206605;
+            double longitude = 12.5000757;
 
             launchMap(latitude, longitude);
         });

@@ -61,9 +61,9 @@ public class ZwickauTownHallActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.71747545784532; //,
+            double latitude = 50.7176004; //,
 
-            double longitude = 12.49741631778036;
+            double longitude = 12.4970803;
 
             launchMap(latitude, longitude);
         });

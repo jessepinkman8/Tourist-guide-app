@@ -61,8 +61,8 @@ public class RobertSchumannHouseActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.718500;//, 12.493900
-            double longitude = 12.493900;
+            double latitude = 50.7172985;
+            double longitude = 12.4961198;
 
             launchMap(latitude, longitude);
         });

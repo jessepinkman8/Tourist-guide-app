@@ -61,8 +61,8 @@ public class GrammarSchoolActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.7180515;
-            double longitude = 12.4978652;
+            double latitude = 50.7291887;
+            double longitude = 12.4845591;
 
             launchMap(latitude, longitude);
         });

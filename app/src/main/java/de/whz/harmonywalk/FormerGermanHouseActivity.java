@@ -61,9 +61,8 @@ public class FormerGermanHouseActivity extends AppCompatActivity {
         });
 
         iv_map.setOnClickListener(v -> {
-            double latitude = 50.727300;//50.727300, 12.488400
-
-            double longitude = 12.488400;
+            double latitude = 50.7173673;
+            double longitude = 12.4959012;
 
             launchMap(latitude, longitude);
         });

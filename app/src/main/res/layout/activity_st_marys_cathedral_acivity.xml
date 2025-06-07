@@ -81,8 +81,8 @@
             android:text="@string/st_marys_cathedral_description" />
         <ImageView
             android:id="@+id/iv_map"
-            android:layout_width="50dp"
-            android:layout_height="50dp"
+            android:layout_width="97dp"
+            android:layout_height="72dp"
             android:layout_gravity="end"
             android:padding="10dp"
             android:src="@drawable/ic_map" />

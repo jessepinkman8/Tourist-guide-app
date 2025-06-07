@@ -1,9 +1,12 @@
 package de.whz.harmonywalk;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.widget.ImageView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -56,6 +59,28 @@ public class PirateShipActivity extends AppCompatActivity {
 
             }
         });
+        iv_map.setOnClickListener(v -> {
+            double latitude = 50.7157652;
+            double longitude = 12.4821777;
+
+            launchMap(latitude, longitude);
+        });
+    }
+
+    private void launchMap(Double latitude, Double longitude) {
+
+        String uri = "https://www.google.com/maps/dir/?api=1"
+                + "&destination=" + latitude + "," + longitude
+                + "&travelmode=driving";
+
+        Intent mapIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(uri));
+        mapIntent.setPackage("com.google.android.apps.maps");
+
+        if (mapIntent.resolveActivity(getPackageManager()) != null) {
+            startActivity(mapIntent);
+        } else {
+            Toast.makeText(this, "Google Maps not installed", Toast.LENGTH_SHORT).show();
+        }
 
     }
 }

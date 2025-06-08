@@ -95,7 +95,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:padding="10dp"
-                android:text="Places Visited = " />
+                android:text="Places Visited   = \n(Bereiste Orte)" />
 
 
             <TextView
@@ -103,7 +103,7 @@
                 style="@style/TextAppearance.AppCompat.Button"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:padding="10dp"
+                android:padding="20dp"
                 android:textStyle="bold"
                 android:text="YOUR POINT" />
 
@@ -171,7 +171,7 @@
             android:gravity="center"
             android:padding="10dp"
             android:text="Scan this code at Any \n
-Shopes To Get Discounts" />
+Shopes To Get Discounts \n (Scanne diesen Code in jedem Geschäft, um Rabatte zu erhalten)" />
 
     </LinearLayout>
 

@@ -78,7 +78,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
-
+                android:textStyle="bold"
                 android:gravity="center"
                 android:padding="10dp"
                 android:text="@string/best_place_to_visit" />

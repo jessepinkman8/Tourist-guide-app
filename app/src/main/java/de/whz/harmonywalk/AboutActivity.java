@@ -1,6 +1,8 @@
 package de.whz.harmonywalk;
 
 import android.os.Bundle;
+import android.text.Html;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -22,8 +24,13 @@ public class AboutActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
         findViewById(R.id.ivBack).setOnClickListener(v -> {
             finish();
         });
+
+        TextView aboutContent = findViewById(R.id.tv_about_content);
+        String aboutText = getString(R.string.about);
+        aboutContent.setText(Html.fromHtml(aboutText.replace("\n", "<br/>"), Html.FROM_HTML_MODE_COMPACT));
     }
 }

@@ -1,7 +1,8 @@
 <resources>
     <string name="app_name">Harmony Walk</string>
     <string name="language_change">Language Change</string>
-    <string name="best_place_to_visit">Highlights in Zwickau</string>
+    <string name="about_title">About</string>
+    <string name="best_place_to_visit">Places in Zwickau</string>
     <string name="settings">Settings</string>
     <string name="map">Map</string>
     <string name="favorites">Favorites</string>
@@ -100,6 +101,9 @@ Near smaller brooks in Waldpark.
     <b>What languages are supported?</b>\n
     Currently, the app supports English and German. Additional languages may be added in future updates.
 </string>
+
+
+
     <string name="about"><b>Welcome to the Robert Schumann City-Walk App!</b>\n\n
         Explore Zwickau like never before by immersing yourself in the life and legacy of Robert Schumann, one of the greatest composers of the Romantic era. This app combines Maps,Augmented reality and cutting-edge\ntechnology to make your city tour interactive,\ninformative, and fun.\n \n
         <b>Our Vision:</b>\n\n

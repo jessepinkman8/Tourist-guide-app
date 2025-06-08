@@ -1,7 +1,8 @@
 <resources>
     <string name="app_name">Harmony Walk</string>
     <string name="language_change">Sprache ändern</string>
-    <string name="best_place_to_visit">Sehenswürdigkeiten in Zwickau</string>
+    <string name="about_title">Über uns</string>
+    <string name="best_place_to_visit">Orte in Zwickau </string>
     <string name="settings">Einstellungen</string>
     <string name="map">Karte</string>
     <string name="favorites">Favoriten</string>
@@ -97,6 +98,8 @@ Nahe kleineren Bächen im Waldpark.
     <b>Welche Sprachen werden unterstützt?</b>\n
     Derzeit unterstützt die App Englisch und Deutsch. Zusätzliche Sprachen können in zukünftigen Updates hinzugefügt werden.
 </string>
+
+
     <string name="about"><b>Willkommen in der Robert Schumann City-Walk App!</b>\n\n
         Erkunden Sie Zwickau wie nie zuvor, indem Sie in das Leben und Vermächtnis von Robert Schumann eintauchen, einem der größten Komponisten der Romantik. Diese App kombiniert Karten, Augmented Reality und modernste\nTechnologie, um Ihre Stadttour interaktiv,\ninformativ und unterhaltsam zu gestalten.\n \n
         <b>Unsere Vision:</b>\n\n

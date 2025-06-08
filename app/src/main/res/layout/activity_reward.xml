@@ -65,7 +65,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:padding="10dp"
-                android:text="YOUR POINT" />
+                android:text="@string/Points"/>
 
 
             <TextView
@@ -76,7 +76,7 @@
                 android:layout_gravity="center"
                 android:textSize="20sp"
                 android:padding="10dp"
-                android:text="YOUR POINT" />
+                android:text="@string/Points" />
 
 
         </LinearLayout>
@@ -95,7 +95,7 @@
                 android:layout_height="wrap_content"
                 android:layout_gravity="center"
                 android:padding="10dp"
-                android:text="Places Visited   = \n(Bereiste Orte)" />
+                android:text="@string/Placesvisited" />
 
 
             <TextView
@@ -170,8 +170,7 @@
             android:layout_gravity="center"
             android:gravity="center"
             android:padding="10dp"
-            android:text="Scan this code at Any \n
-Shopes To Get Discounts \n (Scanne diesen Code in jedem Geschäft, um Rabatte zu erhalten)" />
+            android:text="@string/qr" />
 
     </LinearLayout>
 

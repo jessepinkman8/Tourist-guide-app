@@ -7,6 +7,10 @@
     <string name="map">Map</string>
     <string name="favorites">Favorites</string>
     <string name="rewards">Rewards</string>
+    <string name="Points">YOUR POINT</string>
+    <string name="Placesvisited">Places Visited =</string>
+    <string name="qr">Show this code at
+        Shopes To Get Discounts</string>
     <string name="wooden_bridge">Wooden Bridge</string>
     <string name="robert_schumann">Robert Schumann Monument</string>
     <string name="pirate_ship">Pirate Ship</string>

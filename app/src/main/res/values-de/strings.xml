@@ -6,7 +6,11 @@
     <string name="settings">Einstellungen</string>
     <string name="map">Karte</string>
     <string name="favorites">Favoriten</string>
+    <string name="qr">Zeigen Sie diesen Code im Geschäft vor,
+        um Rabatte zu erhalten.</string>
     <string name="rewards">Belohnungen</string>
+    <string name="Points">Ihre Punkte</string>
+    <string name="Placesvisited">Bereiste Orte =</string>
     <string name="wooden_bridge">Holzbrücke</string>
     <string name="robert_schumann">Robert-Schumann-Denkmal</string>
     <string name="pirate_ship">Piratenschiff</string>

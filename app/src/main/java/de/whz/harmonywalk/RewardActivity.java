@@ -38,6 +38,7 @@ public class RewardActivity extends AppCompatActivity {
         sharedPreferences = getSharedPreferences("HarmonyWalk", Context.MODE_PRIVATE);
         editor = sharedPreferences.edit();
 
+
         tv_point = findViewById(R.id.tv_point);
         ivBack = findViewById(R.id.ivBack);
         placeVisited = findViewById(R.id.placeVisited);
